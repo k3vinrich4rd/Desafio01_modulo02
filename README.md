@@ -1,9 +1,29 @@
-# Desafio01_modulo02
+# Desafio 01 â€” Jogo das tentativas
+> ğŸ“˜ RepositÃ³rio de estudo Â· parte do meu caderno: [github.com/k3vinrich4rd](https://github.com/k3vinrich4rd)
+
 Jogo das tentativas 
 
 
 
-Você deve gerar um número aleatório e comparar com a resposta vinda do usuário. Caso seja o mesmo número o usuário ganha 10 pontos, caso seja número diferente o programa deve comparar para saber se o número está 1 acima ou 1 abaixo do número sorteado, caso positivo o usuário ganha 5 pontos, caso negativo o usuário apenas perde. No fim deverá ser exibida a pontuação do usuário. Tudo via console.
-Entrega Mínima: Sistema sorteia o número e realiza todas as comparações, no final ele exibe a pontuação correta
-Entrega Média: O sistema permite jogar mais de uma vez e soma todas as pontuações.
-Entrega Máxima: O sistema permite adicionar nível de dificuldade de alguma forma e exibe, além da pontuação, os números que o usuário errou e acertou.
+VocÃª deve gerar um nÃºmero aleatÃ³rio e comparar com a resposta vinda do usuÃ¡rio. Caso seja o mesmo nÃºmero o usuÃ¡rio ganha 10 pontos, caso seja nÃºmero diferente o programa deve comparar para saber se o nÃºmero estÃ¡ 1 acima ou 1 abaixo do nÃºmero sorteado, caso positivo o usuÃ¡rio ganha 5 pontos, caso negativo o usuÃ¡rio apenas perde. No fim deverÃ¡ ser exibida a pontuaÃ§Ã£o do usuÃ¡rio. Tudo via console.
+Entrega MÃ­nima: Sistema sorteia o nÃºmero e realiza todas as comparaÃ§Ãµes, no final ele exibe a pontuaÃ§Ã£o correta
+Entrega MÃ©dia: O sistema permite jogar mais de uma vez e soma todas as pontuaÃ§Ãµes.
+Entrega MÃ¡xima: O sistema permite adicionar nÃ­vel de dificuldade de alguma forma e exibe, alÃ©m da pontuaÃ§Ã£o, os nÃºmeros que o usuÃ¡rio errou e acertou.
+
+## O que pratiquei aqui
+- NÃºmero aleatÃ³rio (`Random`) comparado com o palpite do usuÃ¡rio
+- PontuaÃ§Ã£o por proximidade do palpite, com laÃ§o de tentativas
+- Entrada de dados com `Scanner`
+
+## Stack
+- Java Â· projeto IntelliJ (sem Maven/Gradle)
+
+## Como rodar
+Sem build: abra a pasta no IntelliJ e rode `src/JogoDasTentativas.java`.
+
+## Por onde comeÃ§ar a ler
+- [`src/JogoDasTentativas.java`](src/JogoDasTentativas.java) â€” o jogo
+
+## O que eu faria diferente hoje
+- Separar a regra de pontuaÃ§Ã£o em um mÃ©todo testÃ¡vel com JUnit 5.
+- Validar entradas invÃ¡lidas sem quebrar o programa.
